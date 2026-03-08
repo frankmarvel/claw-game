@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Arcade Claw Master 🎮</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🎯 CLAW MASTER 🎯</h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Score:</span>
+                    <span id="score" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Prizes:</span>
+                    <span id="prizes" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Attempts:</span>
+                    <span id="attempts" class="stat-value">5</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="arcade-machine">
+            <div class="machine-top">
+                <div class="light light-1"></div>
+                <div class="light light-2"></div>
+                <div class="light light-3"></div>
+                <div class="marquee">★ CLAW MASTER ★</div>
+                <div class="light light-4"></div>
+                <div class="light light-5"></div>
+                <div class="light light-6"></div>
+            </div>
+
+            <div class="game-window">
+                <canvas id="gameCanvas"></canvas>
+                
+                <div id="claw" class="claw">
+                    <div class="claw-cable"></div>
+                    <div class="claw-head">
+                        <div class="claw-arm claw-left"></div>
+                        <div class="claw-arm claw-right"></div>
+                    </div>
+                </div>
+
+                <div id="prizeContainer" class="prize-container"></div>
+                
+                <div class="floor"></div>
+            </div>
+
+            <div class="control-panel">
+                <div class="instructions">
+                    <p>← → Move Claw | SPACE Drop</p>
+                </div>
+                <div class="controls">
+                    <button id="leftBtn" class="control-btn">◀ LEFT</button>
+                    <button id="dropBtn" class="control-btn drop-btn">⬇ DROP ⬇</button>
+                    <button id="rightBtn" class="control-btn">RIGHT ▶</button>
+                </div>
+                <button id="resetBtn" class="reset-btn">🔄 NEW GAME</button>
+            </div>
+        </div>
+
+        <div class="prize-showcase">
+            <h3>🏆 COLLECTED PRIZES 🏆</h3>
+            <div id="collectedPrizes" class="collected-container"></div>
+        </div>
+    </div>
+
+    <div id="messageBox" class="message-box hidden"></div>
+
+    <script src="game.js"></script>
+</body>
+</html>
